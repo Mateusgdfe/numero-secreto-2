@@ -1,0 +1,59 @@
+body {
+    background-color: lightyellow;
+    text-align: center;
+    justify-items: center;
+    align-items: center;
+    background: url(https://m.media-amazon.com/images/I/812LhA0EAkL.png);
+}
+
+.caixa-jogadores {
+    border: 2px solid black;
+    padding: 15px;
+    width: 350px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.5);
+    margin: 20px auto;
+    border: dashed black;
+}
+
+.lista-jogadores ul {
+    padding-left: 20px;
+}
+
+.lista-jogadores li {
+    margin-bottom: 8px;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 5px;
+}
+
+.caixa-geral {
+    border: 3px solid #000;
+    width: 500px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.4);
+    margin: 40px auto;
+    /* centraliza */
+}
+
+.caixa-form {
+    border: 2px solid black;
+    padding: 15px;
+    width: 350px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.5);
+    margin: 20px auto;
+}
+
+.botao-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
